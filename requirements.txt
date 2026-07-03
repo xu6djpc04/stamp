@@ -1,0 +1,4 @@
+pypdfium2
+pdfplumber
+Pillow
+numpy

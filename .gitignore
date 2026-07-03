@@ -1,0 +1,7 @@
+# 印章圖是實體印鑑，絕不進版控
+references/
+*.png
+
+# 執行過程產出的 PDF
+*.pdf
+!sample*.pdf
